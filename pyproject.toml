@@ -7,7 +7,12 @@ authors = [
     { name = "Sakshi Mane", email = "" }
 ]
 requires-python = ">=3.12"
-dependencies = []
+dependencies = [
+    "django>=6.1.4",
+    "langchain>=1.7.0",
+    "pydantic>=2.14.4",
+    "requests>=2.34.2",
+]
 
 [project.scripts]
 job-finder-ai = "job_finder_ai:main"
